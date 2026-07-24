@@ -1,0 +1,14 @@
+entries:
+- id: pattern-csiro-homogeneous-redundancy
+  name: Homogeneous Redundancy
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/homogeneous-redundancy/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue
+  patternType: product
+  hasPrinciple:
+  - Reliability and safety
+  hasStakeholder:
+  - Data scientists
+  targetUsers: Architects, developers
+  objective: Trustworthiness
+  regulatoryMapping: ISO/IEC 42001:2023 Standard.

@@ -1,0 +1,10 @@
+entries:
+- id: pattern-csiro-encrypted-data-based-trainer
+  name: Encrypted-Data-Based Trainer
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/homomorphic-encryption/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue
+  patternType: product
+  appliesToLifecyclePhase: Design
+  targetUsers: Data scientists
+  objective: Trustworthiness

@@ -1,0 +1,23 @@
+entries:
+- id: pattern-csiro-rai-digital-twin
+  name: RAI Digital Twin
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/rai-digital-twin/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue
+  patternType: product
+  hasPrinciple:
+  - Human
+  - societal and environmental wellbeing
+  - human-centered values
+  - fairness
+  - privacy protection and security
+  - reliability and safety
+  - transparency and explainability
+  - contestability
+  - accountability
+  hasStakeholder:
+  - Operators
+  - ''
+  targetUsers: Architects, d
+  objective: Trustworthiness
+  regulatoryMapping: EU AI Act, ISO/IEC 42001:2023 Standard.

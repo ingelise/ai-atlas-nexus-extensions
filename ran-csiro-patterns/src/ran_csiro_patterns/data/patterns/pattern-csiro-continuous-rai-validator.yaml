@@ -1,0 +1,23 @@
+entries:
+- id: pattern-csiro-continuous-rai-validator
+  name: Continuous RAI Validator
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/continuous-rai-validator/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue
+  patternType: product
+  hasPrinciple:
+  - Human
+  - societal and environmental wellbeing
+  - human-centred values
+  - fairness
+  - privacy protection and security
+  - reliability and safety
+  - transparency and explainability
+  - contestability
+  - accountability
+  hasStakeholder:
+  - Operators
+  - data scientists
+  targetUsers: Architects, developers
+  objective: Trustworthiness
+  regulatoryMapping: EU AI Act, ISO/IEC 42001:2023 Standard.

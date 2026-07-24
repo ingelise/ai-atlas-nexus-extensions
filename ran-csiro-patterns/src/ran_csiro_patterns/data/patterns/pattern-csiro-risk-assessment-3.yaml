@@ -1,0 +1,6 @@
+entries:
+- id: pattern-csiro-risk-assessment-3
+  name: risk-assessment-3
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/risk-assessment-3/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue

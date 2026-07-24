@@ -1,0 +1,12 @@
+entries:
+- id: pattern-csiro-tight-coupling-of-ai-and-non-ai-development
+  name: Tight Coupling of AI and Non-AI Development
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/tight-coupling-of-ai-and-non-ai-development-processes/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue
+  patternType: governance
+  appliesToLifecyclePhase: All stages
+  hasStakeholder:
+  - Development teams
+  targetUsers: Project managers
+  objective: Trustworthiness

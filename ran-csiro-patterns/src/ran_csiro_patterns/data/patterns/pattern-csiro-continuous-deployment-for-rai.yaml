@@ -1,0 +1,24 @@
+entries:
+- id: pattern-csiro-continuous-deployment-for-rai
+  name: Continuous Deployment for RAI
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/continuous-deployment/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue
+  patternType: process
+  appliesToLifecyclePhase: O
+  hasPrinciple:
+  - Human
+  - societal and environmental wellbeing
+  - human-centered values
+  - fairness
+  - privacy protection and security
+  - reliability and safety
+  - transparency and explainability
+  - contestability
+  - accountability
+  hasStakeholder:
+  - Developers
+  - AI u
+  targetUsers: Operators
+  objective: Trustworthiness
+  regulatoryMapping: EU AI Act, ISO/IEC 42001:2023 Standard.

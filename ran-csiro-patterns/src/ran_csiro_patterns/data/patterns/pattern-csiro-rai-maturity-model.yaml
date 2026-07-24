@@ -1,0 +1,25 @@
+entries:
+- id: pattern-csiro-rai-maturity-model
+  name: RAI Maturity Model
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/rai-maturity-model/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue
+  patternType: governance
+  appliesToLifecyclePhase: All stages
+  hasPrinciple:
+  - Human
+  - societal and environmental wellbeing
+  - human-centered values
+  - fairness
+  - privacy protection and security
+  - reliability and safety
+  - transparency and explainability
+  - contestability
+  - accountability
+  hasStakeholder:
+  - AI technology producers and procurers
+  - AI solution producers and procurers
+  - RAI tool producers and procurers
+  targetUsers: RAI governors
+  objective: Trustworthiness
+  regulatoryMapping: EU AI Act, ISO/IEC 42001:2023 Standard.

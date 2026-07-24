@@ -1,0 +1,13 @@
+entries:
+- id: pattern-csiro-multi-level-co-architecting
+  name: Multi-Level Co-Architecting
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/multi-level-co-architecting/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue
+  patternType: process
+  appliesToLifecyclePhase: Design
+  hasStakeholder:
+  - Developers
+  - data scientists
+  targetUsers: Architects
+  objective: Trustworthiness

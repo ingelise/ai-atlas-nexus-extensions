@@ -1,0 +1,51 @@
+[project]
+name = "ran-csiro-patterns"
+authors = [
+    { name = "Inge Vejsbjerg", email = "ingevejs@ie.ibm.com" },
+]
+keywords = [
+    "ai risks",
+    "ai governance",
+    "responsible ai",
+    "patterns"
+]
+license = { text = "Apache-2.0" }
+description = "CSIRO Responsible AI Pattern Catalogue integration for AI Atlas Nexus - links governance patterns to identified risks as mitigations."
+dynamic = [
+    "version",
+    "readme",
+]
+requires-python = ">=3.11, <3.12.5"
+classifiers = [
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Operating System :: MacOS :: MacOS X",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: Microsoft :: Windows",
+]
+dependencies = [
+    "linkml",
+    "linkml_runtime",
+    "pydantic",
+    "requests",
+]
+
+[tool.setuptools.dynamic]
+version = { attr = "ran_csiro_patterns.__version__" }
+readme = { file = [
+    "README.md",
+], content-type = "text/markdown" }
+
+[tool.setuptools.package-data]
+mypkg = ["*.json", "*.yaml", "*.svg"]
+
+[tool.isort]
+profile = "black"
+line_length = 88
+remove_redundant_aliases = true
+group_by_package = true
+combine_star = true
+lines_after_imports = 2

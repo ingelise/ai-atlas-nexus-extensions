@@ -1,0 +1,14 @@
+entries:
+- id: pattern-csiro-customized-agile-process
+  name: Customized Agile Process
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/customized-agile-process/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue
+  patternType: governance
+  appliesToLifecyclePhase: All stages
+  hasStakeholder:
+  - Development teams
+  - ''
+  targetUsers: Project managers
+  objective: Trustworthiness
+  regulatoryMapping: ISO/IEC 42001:2023 Standard.

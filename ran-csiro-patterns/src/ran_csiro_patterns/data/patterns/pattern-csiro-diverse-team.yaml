@@ -1,0 +1,13 @@
+entries:
+- id: pattern-csiro-diverse-team
+  name: Diverse Team
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/diverse-team/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue
+  patternType: governance
+  appliesToLifecyclePhase: All stages
+  hasStakeholder:
+  - Development teams
+  targetUsers: Project manager
+  objective: Trustworthiness
+  regulatoryMapping: EU AI Act, ISO/IEC 42001:2023 Standard.

@@ -1,0 +1,14 @@
+entries:
+- id: pattern-csiro-verifiable-claim-for-ai-system-artifacts
+  name: Verifiable Claim for AI System Artifacts
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/verifiable-claim/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue
+  patternType: governance
+  appliesToLifecyclePhase: All stages
+  hasStakeholder:
+  - Development teams
+  - AI users
+  targetUsers: Project managers
+  objective: Trustworthiness
+  regulatoryMapping: EU AI Act.

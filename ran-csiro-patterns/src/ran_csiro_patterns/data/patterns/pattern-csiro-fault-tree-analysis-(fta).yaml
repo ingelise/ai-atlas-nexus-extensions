@@ -1,0 +1,11 @@
+entries:
+- id: pattern-csiro-fault-tree-analysis-(fta)
+  name: Fault Tree Analysis (FTA)
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/fta/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue
+  patternType: governance
+  appliesToLifecyclePhase: Requirements engineering, testing, operation
+  targetUsers: Project managers
+  objective: Trustworthiness
+  regulatoryMapping: EU AI Act, ISO/IEC 42001:2023 Standard.

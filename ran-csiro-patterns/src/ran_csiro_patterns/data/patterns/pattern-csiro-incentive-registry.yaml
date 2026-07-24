@@ -1,0 +1,12 @@
+entries:
+- id: pattern-csiro-incentive-registry
+  name: Incentive Registry
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/incentive-registry/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue
+  patternType: product
+  hasStakeholder:
+  - Data scientists
+  targetUsers: Architects, developers
+  objective: Trustworthiness
+  regulatoryMapping: EU AI Act, ISO/IEC 42001:2023 Standard.

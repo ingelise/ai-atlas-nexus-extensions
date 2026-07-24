@@ -1,0 +1,138 @@
+id: https://w3id.org/ai-atlas-nexus/rai_pattern
+name: rai_pattern
+version: 0.1.0
+description: CSIRO Responsible AI Pattern Catalogue integration for AI Atlas Nexus
+default_curi_maps:
+  - semweb_context
+imports:
+  - linkml:types
+  - common
+prefixes:
+  linkml: https://w3id.org/linkml/
+  airo: https://w3id.org/airo#
+  nexus: https://w3id.org/ai-atlas-nexus/
+  csiro: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/
+  dpv: https://w3id.org/dpv#
+
+default_range: string
+default_prefix: nexus
+
+enums:
+  PatternType:
+    description: Classification of pattern by type
+    permissible_values:
+      governance:
+        description: Governance patterns address organizational structures, processes, and policies
+      process:
+        description: Process patterns address governance and process patterns
+      product:
+        description: Product patterns address design and implementation patterns
+
+  PatternLevel:
+    description: Scope level at which the pattern typically applies
+    permissible_values:
+      industry:
+        description: Patterns applicable across industry sectors
+      organization:
+        description: Patterns applicable within an organization
+      team:
+        description: Patterns applicable to a team or project
+
+classes:
+  RAIPattern:
+    is_a: Entry
+    description: >-
+      A Responsible AI pattern from the CSIRO catalogue. Patterns are reusable solutions to
+      recurring AI governance, process, or product design challenges.
+      Note: pattern descriptions are NOT stored in this graph per CC BY-NC-ND 4.0 license.
+      Full descriptions are available at https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/
+    class_uri: csiro:RAIPattern
+    attributes:
+      patternType:
+        description: Classification of the pattern (governance, process, or product)
+        range: PatternType
+        required: true
+      patternLevel:
+        description: Scope level where the pattern typically applies
+        range: PatternLevel
+        required: false
+      sourceUrl:
+        description: Canonical URL to the CSIRO pattern documentation (not prose, metadata only per license)
+        range: uri
+        required: true
+    slot_usage:
+      hasPrinciple:
+        description: Principles that the pattern aligns with or promotes
+        multivalued: true
+        inlined: false
+      mitigatesRisk:
+        description: Risks that this pattern helps mitigate
+        multivalued: true
+        inlined: false
+        range: Risk
+      satisfiesControl:
+        description: RiskControl/Obligations that this pattern helps satisfy
+        multivalued: true
+        inlined: false
+        range: RiskControl
+      appliesToLifecyclePhase:
+        description: AI lifecycle phases where the pattern is applicable
+        multivalued: true
+        inlined: false
+        range: AiLifecyclePhase
+      relatedPattern:
+        description: Other RAIPatterns that are related (e.g., complement, extend, or conflict with this one)
+        multivalued: true
+        inlined: false
+        range: RAIPattern
+      hasStakeholder:
+        description: Stakeholders impacted by or relevant to this pattern
+        multivalued: true
+        inlined: false
+        range: Stakeholder
+      isDefinedByTaxonomy:
+        description: Reference to the CSIRO RAI Pattern Catalogue taxonomy
+        inlined: false
+        range: PatternTaxonomy
+    slots:
+      - hasPrinciple
+      - mitigatesRisk
+      - satisfiesControl
+      - appliesToLifecyclePhase
+      - relatedPattern
+      - hasStakeholder
+      - isDefinedByTaxonomy
+
+  PatternTaxonomy:
+    is_a: Taxonomy
+    description: The CSIRO Responsible AI Pattern Catalogue
+    class_uri: csiro:PatternTaxonomy
+
+slots:
+  mitigatesRisk:
+    description: Links a RAIPattern to risks it helps mitigate
+    domain: RAIPattern
+    range: Risk
+    multivalued: true
+    inlined: false
+
+  satisfiesControl:
+    description: Links a RAIPattern to RiskControls/Obligations it helps satisfy
+    domain: RAIPattern
+    range: RiskControl
+    multivalued: true
+    inlined: false
+
+  appliesToLifecyclePhase:
+    description: Lifecycle phases where a pattern is applicable
+    domain: RAIPattern
+    range: AiLifecyclePhase
+    multivalued: true
+    inlined: false
+
+  relatedPattern:
+    description: Other patterns related to this one (self-referential)
+    domain: RAIPattern
+    range: RAIPattern
+    multivalued: true
+    inlined: false

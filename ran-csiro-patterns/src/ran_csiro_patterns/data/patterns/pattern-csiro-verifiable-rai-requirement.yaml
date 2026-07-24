@@ -1,0 +1,16 @@
+entries:
+- id: pattern-csiro-verifiable-rai-requirement
+  name: Verifiable RAI Requirement
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/verifiable-rai-requirement/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue
+  patternType: process
+  appliesToLifecyclePhase: Requirements
+  hasStakeholder:
+  - Developers
+  - data scientists
+  - testers
+  - operators
+  targetUsers: Business analysts
+  objective: Trustworthiness
+  regulatoryMapping: ISO/IEC 42001:2023 Standard.

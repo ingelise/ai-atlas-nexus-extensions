@@ -1,0 +1,24 @@
+entries:
+- id: pattern-csiro-multi-level-co-versioning
+  name: Multi-Level Co-Versioning
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/multi-level-co-versioning/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue
+  patternType: process
+  appliesToLifecyclePhase: Operation
+  hasPrinciple:
+  - Human
+  - societal and environmental wellbeing
+  - human-centered values
+  - fairness
+  - privacy protection and security
+  - reliability and safety
+  - transparency and explainability
+  - contestability
+  - accountability
+  hasStakeholder:
+  - Developers
+  - AI u
+  targetUsers: Operators
+  objective: Trustworthiness
+  regulatoryMapping: ISO/IEC 42001:2023 Standard.

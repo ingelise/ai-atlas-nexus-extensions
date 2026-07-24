@@ -1,0 +1,154 @@
+id: https://w3id.org/ai-atlas-nexus/rai-pattern-common
+name: rai_pattern_common
+description: Common types and slots for RAI Pattern schema
+default_curi_maps:
+  - semweb_context
+imports:
+  - linkml:types
+prefixes:
+  linkml: https://w3id.org/linkml/
+  airo: https://w3id.org/airo#
+  nexus: https://w3id.org/ai-atlas-nexus/
+  csiro: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/
+  dpv: https://w3id.org/dpv#
+  schema: http://schema.org/
+  skos: http://www.w3.org/2004/02/skos/core#
+
+default_range: string
+default_prefix: nexus
+
+slots:
+  id:
+    identifier: true
+    required: true
+    slot_uri: schema:identifier
+    description: A unique identifier for this entity
+
+  name:
+    slot_uri: schema:name
+    description: A text name for this entity
+
+  description:
+    slot_uri: schema:description
+    description: A description of this entity
+
+  url:
+    slot_uri: schema:url
+    range: uri
+    description: An optional URL associated with this entity
+
+  dateCreated:
+    slot_uri: schema:dateCreated
+    range: date
+    description: The date on which the entity was created
+
+  dateModified:
+    slot_uri: schema:dateModified
+    range: date
+    description: The date on which the entity was most recently modified
+
+  version:
+    description: Version identifier
+    range: string
+
+  hasDocumentation:
+    description: Reference to documentation
+    range: string
+    inlined: false
+
+  hasLicense:
+    description: License under which this entity is distributed
+    range: string
+    inlined: false
+
+  isDefinedByTaxonomy:
+    description: Taxonomy that defines this entity
+    range: string
+    inlined: false
+
+  hasPrinciple:
+    description: Principle relevant to this entity
+    multivalued: true
+    inlined: false
+    range: string
+
+  hasStakeholder:
+    description: Stakeholder relevant to this entity
+    multivalued: true
+    inlined: false
+    range: string
+
+classes:
+  Entity:
+    abstract: true
+    description: A generic entity
+    slots:
+      - id
+      - name
+      - description
+      - url
+      - dateCreated
+      - dateModified
+
+  Entry:
+    is_a: Entity
+    abstract: true
+    description: An entry with metadata
+    attributes:
+      type:
+        description: The entry type or class designation
+        range: string
+        designates_type: true
+    slots:
+      - isDefinedByTaxonomy
+      - hasDocumentation
+
+  Taxonomy:
+    is_a: Entity
+    abstract: true
+    description: A taxonomy of entities
+    attributes:
+      type:
+        description: The type designation
+        range: string
+        designates_type: true
+    slots:
+      - version
+      - hasDocumentation
+      - hasLicense
+
+  Concept:
+    is_a: Entity
+    abstract: true
+    description: A concept
+
+  Control:
+    is_a: Entity
+    abstract: true
+    description: A measure that maintains and/or modifies risk
+
+  Risk:
+    is_a: Entry
+    description: An AI risk
+    class_uri: airo:Risk
+
+  RiskControl:
+    is_a: Control
+    description: A measure that mitigates risk
+    class_uri: airo:RiskControl
+
+  Principle:
+    is_a: Entry
+    description: A principle or value
+    class_uri: dpv:Principle
+
+  Stakeholder:
+    is_a: Entity
+    description: A stakeholder
+    class_uri: airo:Stakeholder
+
+  AiLifecyclePhase:
+    is_a: Entity
+    abstract: true
+    description: A phase of the AI lifecycle
+    class_uri: airo:AILifecyclePhase

@@ -1,0 +1,24 @@
+entries:
+- id: pattern-csiro-rai-assessment-for-test-cases
+  name: RAI Assessment for Test Cases
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/rai-assessment-for-test-cases/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue
+  patternType: process
+  appliesToLifecyclePhase: Testing
+  hasPrinciple:
+  - Human
+  - societal and environmental wellbeing
+  - human-centered values
+  - fairness
+  - privacy protection and security
+  - reliability and safety
+  - transparency and explainability
+  - contestability
+  - accountability
+  hasStakeholder:
+  - Developers
+  - data scientists
+  targetUsers: Testers
+  objective: Trustworthiness
+  regulatoryMapping: EU AI Act.

@@ -1,0 +1,16 @@
+entries:
+- id: pattern-csiro-secure-aggregator
+  name: Secure Aggregator
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/secure-multi-party-computation/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue
+  patternType: product
+  appliesToLifecyclePhase: Design
+  hasPrinciple:
+  - Privacy protection and security
+  hasStakeholder:
+  - RAI governors
+  - AI users
+  - AI consumers
+  targetUsers: Data scientists
+  objective: Trustworthiness

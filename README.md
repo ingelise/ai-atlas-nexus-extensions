@@ -56,7 +56,8 @@ Once the extension project is generated, follow the instructions below.
 
 | Name| Tags | Description|
 | :--- |  :--- | :--- |
-| [AI Atlas Nexus ARES Intgeration](https://github.com/IBM/ai-atlas-nexus-extensions/tree/main/ran-ares-integration) | AI robustness evaluation, AI risks, red-teaming | ARES Integration for AI Atlas Nexus allows you to run AI robustness evaluations on AI Systems derived from use cases.|
+| [AI Atlas Nexus ARES Integration](https://github.com/IBM/ai-atlas-nexus-extensions/tree/main/ran-ares-integration) | AI robustness evaluation, AI risks, red-teaming | ARES Integration for AI Atlas Nexus allows you to run AI robustness evaluations on AI Systems derived from use cases.|
+| [CSIRO Responsible AI Pattern Catalogue](https://github.com/IBM/ai-atlas-nexus-extensions/tree/main/ran-csiro-patterns) | AI governance patterns, risk mitigation, responsible AI | Integration of CSIRO's ~65 governance, process, and product patterns as applicable mitigations for identified AI risks. Metadata-only design respects CC BY-NC-ND 4.0 license. Links patterns to risks via curated EU AI Act mappings.|
 
 
 ## License

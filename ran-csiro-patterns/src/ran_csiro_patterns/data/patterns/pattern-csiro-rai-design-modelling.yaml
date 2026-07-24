@@ -1,0 +1,14 @@
+entries:
+- id: pattern-csiro-rai-design-modelling
+  name: RAI Design Modelling
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/rai-design-modelling/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue
+  patternType: process
+  appliesToLifecyclePhase: Design
+  hasStakeholder:
+  - Developers
+  - data scientists
+  targetUsers: Architects
+  objective: Trustworthiness
+  regulatoryMapping: EU AI Act, ISO/IEC 42001:2023 Standard.

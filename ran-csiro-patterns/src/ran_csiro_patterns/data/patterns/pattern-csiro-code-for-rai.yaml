@@ -1,0 +1,16 @@
+entries:
+- id: pattern-csiro-code-for-rai
+  name: Code for RAI
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/code-for-rai/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue
+  patternType: governance
+  appliesToLifecyclePhase: All stages
+  hasStakeholder:
+  - Employees
+  - AI users
+  - AI impacted subjects
+  - AI consumers
+  targetUsers: Management teams
+  objective: Trustworthiness
+  regulatoryMapping: EU AI Act, ISO/IEC 42001:2023 Standard.

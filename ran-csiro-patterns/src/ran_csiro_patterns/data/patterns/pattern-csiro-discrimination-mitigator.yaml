@@ -1,0 +1,16 @@
+entries:
+- id: pattern-csiro-discrimination-mitigator
+  name: Discrimination Mitigator
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/discrimination-mitigation/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue
+  patternType: product
+  appliesToLifecyclePhase: Design
+  hasPrinciple:
+  - Fairness
+  hasStakeholder:
+  - RAI governors
+  - AI users
+  - AI consumers
+  targetUsers: Data scientists
+  objective: Trustworthiness

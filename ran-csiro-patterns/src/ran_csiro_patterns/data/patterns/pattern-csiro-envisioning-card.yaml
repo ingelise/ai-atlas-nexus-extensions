@@ -1,0 +1,16 @@
+entries:
+- id: pattern-csiro-envisioning-card
+  name: Envisioning Card
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/envisioning-card/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue
+  patternType: process
+  appliesToLifecyclePhase: Design
+  hasStakeholder:
+  - Developers
+  - data scientists
+  relatedPattern:
+  - N/A
+  targetUsers: Product managers
+  objective: Trustworthiness
+  regulatoryMapping: EU AI Act, ISO/IEC 42001:2023 Standard.

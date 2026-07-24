@@ -1,0 +1,6 @@
+entries:
+- id: pattern-csiro-stakeholders-1
+  name: stakeholders-1
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/stakeholders-1/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue

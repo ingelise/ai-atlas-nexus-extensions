@@ -1,0 +1,39 @@
+pattern_id,pattern_name,mapping_basis,confidence_level,notes
+pattern-csiro-rai-law-and-regulation,RAI Law and Regulation,EU AI Act Annex III (High-Risk AI Systems),high,Governance pattern aligns with AI Act compliance requirements
+pattern-csiro-rai-governance-via-apis,RAI Governance via APIs,EU AI Act Articles 6-9 (Governance),high,API-driven governance aligns with AI Act governance framework
+pattern-csiro-rai-standards,RAI Standards,EU AI Act + ISO/IEC 42001,high,Explicit standard mapping provided by CSIRO
+pattern-csiro-rai-maturity-model,RAI Maturity Model,EU AI Act Risk Assessment,high,Maturity models support Article 4 risk assessment
+pattern-csiro-building-code,Building Code,EU AI Act Compliance,high,Code-based compliance patterns
+pattern-csiro-leadership-commitment-for-rai,Leadership Commitment for RAI,EU AI Act Governance,medium,Leadership commitment supports AI Act governance requirements
+pattern-csiro-diverse-team,Diverse Team,EU AI Act Article 10 (Human Oversight),medium,Diverse teams support human oversight and reduce discrimination risk
+pattern-csiro-independent-oversight,Independent Oversight,EU AI Act Article 10 (Human Oversight),high,Direct governance pattern for oversight requirements
+pattern-csiro-rai-black-box,RAI Black Box,EU AI Act Article 13 (Transparency),medium,Black box methods support transparency requirements
+pattern-csiro-global-explainer,Global Explainer,EU AI Act Article 13 (Transparency),high,Explainability directly supports transparency requirements
+pattern-csiro-global-view-auditor,Global View Auditor,EU AI Act Article 4 (Risk Assessment),high,Auditing supports risk assessment and compliance
+pattern-csiro-local-explainer,Local Explainer,EU AI Act Article 13 (Transparency),high,Local explanability supports transparency
+pattern-csiro-fairness-assessor,Fairness Assessor,EU AI Act + Fairness Risk,high,Direct fairness assessment pattern
+pattern-csiro-discrimination-mitigator,Discrimination Mitigator,EU AI Act Discrimination Risk,high,Direct discrimination mitigation pattern
+pattern-csiro-privacy-by-design,Privacy by Design,EU AI Act + Privacy Risk,high,Privacy pattern aligns with privacy protection requirements
+pattern-csiro-encrypted-data-based-trainer,Encrypted Data-Based Trainer,EU AI Act + Privacy Risk,high,Encryption for privacy supports privacy protection
+pattern-csiro-federated-learner,Federated Learner,EU AI Act + Privacy Risk,medium,Federated learning supports privacy-preserving development
+pattern-csiro-continuous-rai-validator,Continuous RAI Validator,EU AI Act Article 26 (Continuous Monitoring),high,Continuous validation supports monitoring requirements
+pattern-csiro-continuous-deployment-for-rai,Continuous Deployment for RAI,EU AI Act Article 26 (Continuous Monitoring),medium,Continuous deployment supports monitoring
+pattern-csiro-ai-suitability-assessment,AI Suitability Assessment,EU AI Act Article 4 (Risk Assessment),high,Suitability assessment precedes risk assessment
+pattern-csiro-extensible-adaptive-dynamic-rai-risk-assessment,Extensible Adaptive Dynamic RAI Risk Assessment,EU AI Act Article 4 (Risk Assessment),high,Dynamic risk assessment directly implements AI Act requirement
+pattern-csiro-fmea,Failure Mode and Effects Analysis (FMEA),EU AI Act Article 4 (Risk Assessment),high,FMEA is standard risk assessment methodology
+pattern-csiro-fta,Fault Tree Analysis (FTA),EU AI Act Article 4 (Risk Assessment),high,FTA is standard risk assessment methodology
+pattern-csiro-envisioning-card,Envisioning Card,EU AI Act Risk Assessment (Early Stage),medium,Early-stage elicitation supports risk assessment
+pattern-csiro-co-versioning-registry,Co-versioning Registry,EU AI Act Article 12 (Record Keeping),high,Registry supports record keeping requirements
+pattern-csiro-rai-construction-with-reuse,RAI Construction with Reuse,EU AI Act General Compliance,medium,Component reuse supports consistent governance
+pattern-csiro-customized-agile-process,Customized Agile Process,EU AI Act Article 26 (Post-Market Monitoring),medium,Agile processes support continuous monitoring
+pattern-csiro-code-for-rai,Code for RAI,EU AI Act Compliance,medium,Code-based patterns support consistent implementation
+pattern-csiro-continuous-documentation-using-templates,Continuous Documentation using Templates,EU AI Act Article 12 (Record Keeping),high,Continuous documentation supports record keeping
+pattern-csiro-ai-mode-switcher,AI Mode Switcher,EU AI Act Article 10 (Human Oversight),medium,Mode switching supports human oversight mechanisms
+pattern-csiro-human-ai-interaction-patterns,Human-AI Interaction Patterns,EU AI Act Article 10 (Human Oversight),medium,Interaction patterns support human oversight
+pattern-csiro-incentive-registry,Incentive Registry,EU AI Act Governance,low,Governance support for incentive alignment
+pattern-csiro-multi-level-co-architecting,Multi-level Co-Architecting,EU AI Act Governance,low,Governance pattern for stakeholder engagement
+pattern-csiro-stakeholders,Stakeholders,EU AI Act Article 14 (Conformity Assessment),low,Stakeholder engagement supports conformity
+pattern-csiro-risk-assessment,Risk Assessment,EU AI Act Article 4 (Risk Assessment),high,Core risk assessment pattern
+pattern-csiro-rai-sandbox,RAI Sandbox,EU AI Act Article 53 (Regulatory Sandboxes),high,Sandbox supports innovation while maintaining compliance
+pattern-csiro-homogeneous-redundancy,Homogeneous Redundancy,EU AI Act Reliability,high,Redundancy supports reliability requirements
+pattern-csiro-data-lineage,Data Lineage,EU AI Act Article 12 (Record Keeping),medium,Data lineage supports record keeping

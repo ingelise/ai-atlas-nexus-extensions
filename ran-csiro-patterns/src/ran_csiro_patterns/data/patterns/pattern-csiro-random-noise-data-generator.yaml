@@ -1,0 +1,16 @@
+entries:
+- id: pattern-csiro-random-noise-data-generator
+  name: Random Noise Data Generator
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/random-noise-data-generator/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue
+  patternType: product
+  appliesToLifecyclePhase: Design
+  hasPrinciple:
+  - Privacy protection and security
+  hasStakeholder:
+  - RAI governors
+  - AI users
+  - AI consumers
+  targetUsers: Data scientists
+  objective: Trustworthiness

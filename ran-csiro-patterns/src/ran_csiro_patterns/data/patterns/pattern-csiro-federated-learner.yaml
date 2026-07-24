@@ -1,0 +1,16 @@
+entries:
+- id: pattern-csiro-federated-learner
+  name: Federated Learner
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/federated-learner/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue
+  patternType: product
+  hasPrinciple:
+  - Privacy protection and security
+  - reliability and safety
+  hasStakeholder:
+  - Developers
+  - operators
+  targetUsers: Architects, data scientists
+  objective: Trustworthiness
+  regulatoryMapping: EU AI Act.

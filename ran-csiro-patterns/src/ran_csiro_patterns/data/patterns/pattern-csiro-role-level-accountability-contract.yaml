@@ -1,0 +1,16 @@
+entries:
+- id: pattern-csiro-role-level-accountability-contract
+  name: Role-Level Accountability Contract
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/role-level-accountability/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue
+  patternType: governance
+  appliesToLifecyclePhase: All stages
+  hasStakeholder:
+  - Employees
+  - AI users
+  - AI impacted subjects
+  - AI consumers
+  targetUsers: Management teams
+  objective: Trustworthiness
+  regulatoryMapping: EU AI Act, ISO/IEC 42001:2023 Standard.

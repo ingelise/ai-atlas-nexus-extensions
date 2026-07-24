@@ -1,0 +1,24 @@
+entries:
+- id: pattern-csiro-extensible,-adaptive-and-dynamic-rai-risk-assessment
+  name: Extensible, Adaptive and Dynamic RAI Risk Assessment
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/extensible-adaptive-dynamic-risk-assessment/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue
+  patternType: process
+  appliesToLifecyclePhase: Operation
+  hasPrinciple:
+  - Human
+  - societal and environmental wellbeing
+  - human-centered values
+  - fairness
+  - privacy protection and security
+  - reliability and safety
+  - transparency and explainability
+  - contestability
+  - accountability
+  hasStakeholder:
+  - Developers
+  - b
+  targetUsers: Operators
+  objective: Trustworthiness
+  regulatoryMapping: EU AI Act, ISO/IEC 42001:2023 Standard.

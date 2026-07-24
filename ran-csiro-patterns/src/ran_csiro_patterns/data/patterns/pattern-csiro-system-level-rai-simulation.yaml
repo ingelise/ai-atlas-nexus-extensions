@@ -1,0 +1,14 @@
+entries:
+- id: pattern-csiro-system-level-rai-simulation
+  name: System-Level RAI Simulation
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/system-level-rai-simulation/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue
+  patternType: process
+  appliesToLifecyclePhase: Design
+  hasStakeholder:
+  - Developers
+  - data scientists
+  targetUsers: Architects
+  objective: Trustworthiness
+  regulatoryMapping: EU AI Act, ISO/IEC 42001:2023 Standard.

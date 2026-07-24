@@ -1,0 +1,12 @@
+entries:
+- id: pattern-csiro-rai-construction-with-reuse
+  name: RAI Construction with Reuse
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/rai-construction-with-reuse/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue
+  patternType: process
+  appliesToLifecyclePhase: Implementation
+  hasStakeholder:
+  - Testers
+  targetUsers: Developers
+  objective: Trustworthiness

@@ -1,0 +1,14 @@
+entries:
+- id: pattern-csiro-co-versioning-registry
+  name: Co-Versioning Registry
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/co-versioning-registry/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue
+  patternType: product
+  hasStakeholder:
+  - Operators
+  - developers
+  - data scientists
+  targetUsers: Architects, developers
+  objective: Trustworthiness, trust
+  regulatoryMapping: EU AI Act, ISO/IEC 42001:2023 Standard.

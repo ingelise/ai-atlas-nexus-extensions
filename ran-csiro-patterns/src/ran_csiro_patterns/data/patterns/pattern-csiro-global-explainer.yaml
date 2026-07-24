@@ -1,0 +1,17 @@
+entries:
+- id: pattern-csiro-global-explainer
+  name: Global Explainer
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/global-explainer/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue
+  patternType: product
+  appliesToLifecyclePhase: Design
+  hasPrinciple:
+  - Explainability
+  hasStakeholder:
+  - UX/UI designer
+  - RAI governors
+  - AI users
+  - AI consumers
+  targetUsers: Data scientists
+  objective: Trust

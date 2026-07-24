@@ -1,0 +1,16 @@
+entries:
+- id: pattern-csiro-rai-sandbox
+  name: RAI Sandbox
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/rai-sandbox/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue
+  patternType: product
+  hasPrinciple:
+  - Human-centered values
+  - fairness
+  - privacy protection and security
+  - reliability and safety
+  hasStakeholder:
+  - Data scientists
+  targetUsers: Architects, developers
+  objective: Trustworthiness

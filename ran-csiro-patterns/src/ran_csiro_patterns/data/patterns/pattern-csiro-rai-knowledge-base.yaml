@@ -1,0 +1,24 @@
+entries:
+- id: pattern-csiro-rai-knowledge-base
+  name: RAI Knowledge Base
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/rai-knowledge-base/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue
+  patternType: product
+  hasPrinciple:
+  - Human
+  - societal and environmental wellbeing
+  - human-centred values
+  - fairness
+  - privacy protection and security
+  - reliability and safety
+  - transparency and explainability
+  - contestability
+  - accountability
+  hasStakeholder:
+  - RAI governors
+  - AI users
+  - AI consumers
+  targetUsers: Architects, developers, data scientists
+  objective: Trustworthiness
+  regulatoryMapping: ISO/IEC 42001:2023 Standard.

@@ -1,0 +1,18 @@
+entries:
+- id: pattern-csiro-ai-mode-switcher
+  name: AI Mode Switcher
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/ai-mode-switcher/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue
+  patternType: product
+  hasPrinciple:
+  - Human-centered values
+  - privacy protection and security
+  - contestability
+  hasStakeholder:
+  - Operators
+  - AI users
+  - AI consumers
+  targetUsers: Architects, developers
+  objective: Trustworthiness, trust
+  regulatoryMapping: EU AI Act, ISO/IEC 42001:2023 Standard.

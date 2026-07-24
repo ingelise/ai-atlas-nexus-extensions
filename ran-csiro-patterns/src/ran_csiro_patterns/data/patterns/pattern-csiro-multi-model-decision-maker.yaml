@@ -1,0 +1,16 @@
+entries:
+- id: pattern-csiro-multi-model-decision-maker
+  name: Multi-Model Decision-Maker
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/multi-model-decision-maker/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue
+  patternType: product
+  hasPrinciple:
+  - Reliability and safety
+  - fairness
+  hasStakeholder:
+  - AI users
+  - AI consumers
+  targetUsers: Architects, developers, data scientists
+  objective: Trustworthiness
+  regulatoryMapping: ISO/IEC 42001:2023 Standard.

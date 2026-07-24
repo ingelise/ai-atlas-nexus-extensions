@@ -1,0 +1,13 @@
+entries:
+- id: pattern-csiro-continuous-documentation-using-templates
+  name: Continuous Documentation Using Templates
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/continuous-documentation-using-templates/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue
+  patternType: governance
+  appliesToLifecyclePhase: All stages
+  hasStakeholder:
+  - Development teams
+  targetUsers: Project managers
+  objective: Trustworthiness
+  regulatoryMapping: EU AI Act, ISO/IEC 42001:2023 Standard.

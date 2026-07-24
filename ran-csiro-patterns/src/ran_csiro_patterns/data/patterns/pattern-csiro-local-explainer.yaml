@@ -1,0 +1,17 @@
+entries:
+- id: pattern-csiro-local-explainer
+  name: Local Explainer
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/local-explainer/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue
+  patternType: product
+  appliesToLifecyclePhase: Design
+  hasPrinciple:
+  - Explainability
+  hasStakeholder:
+  - UX/UI designer
+  - RAI governors
+  - AI users
+  - AI consumers
+  targetUsers: Data scientists
+  objective: Trust

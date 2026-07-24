@@ -1,0 +1,25 @@
+entries:
+- id: pattern-csiro-rai-bill-of-materials
+  name: RAI Bill of Materials
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/rai-bill-of-materials/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue
+  patternType: governance
+  appliesToLifecyclePhase: All stages
+  hasPrinciple:
+  - HSE well-being
+  - human-centered values
+  - fairness
+  - privacy protection &amp; security
+  - reliability &amp; safety
+  - transparency &amp; explainability
+  - contestability
+  - accountability
+  hasStakeholder:
+  - Employees
+  - AI users
+  - AI impacted subjects
+  - AI consumers
+  targetUsers: Management teams
+  objective: Trust
+  regulatoryMapping: EU AI Act, ISO/IEC 42001:2023 Standard.

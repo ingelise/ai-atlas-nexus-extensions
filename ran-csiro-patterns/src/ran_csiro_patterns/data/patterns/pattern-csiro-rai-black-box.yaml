@@ -1,0 +1,14 @@
+entries:
+- id: pattern-csiro-rai-black-box
+  name: RAI Black Box
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/rai-black-box/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue
+  patternType: product
+  hasStakeholder:
+  - RAI governors
+  - AI users
+  - AI consumers
+  targetUsers: Architects, developers
+  objective: Trust
+  regulatoryMapping: EU AI Act, ISO/IEC 42001:2023 Standard.

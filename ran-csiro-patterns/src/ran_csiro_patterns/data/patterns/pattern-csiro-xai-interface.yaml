@@ -1,0 +1,23 @@
+entries:
+- id: pattern-csiro-xai-interface
+  name: XAI Interface
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/xai-interface/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue
+  patternType: process
+  appliesToLifecyclePhase: Design
+  hasPrinciple:
+  - Human
+  - societal and environmental wellbeing
+  - human-centered values
+  - fairness
+  - privacy protection and security
+  - reliability and safety
+  - transparency and explainability
+  - contestability
+  - accountability
+  hasStakeholder:
+  - Developers
+  targetUsers: Data scientists, UX/UI designers
+  objective: Trustworthiness
+  regulatoryMapping: ISO/IEC 42001:2023 Standard.

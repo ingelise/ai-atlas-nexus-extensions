@@ -1,0 +1,13 @@
+entries:
+- id: pattern-csiro-human-ai-interaction-patterns
+  name: Human-AI Interaction Patterns
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/human-ai-interaction-patterns/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue
+  patternType: product
+  hasStakeholder:
+  - Development teams
+  - AI users
+  - AI consumers
+  targetUsers: Designers
+  objective: Trustworthiness

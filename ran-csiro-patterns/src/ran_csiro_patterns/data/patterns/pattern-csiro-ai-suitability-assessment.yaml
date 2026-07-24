@@ -1,0 +1,13 @@
+entries:
+- id: pattern-csiro-ai-suitability-assessment
+  name: AI Suitability Assessment
+  type: RAIPattern
+  sourceUrl: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/ai-suitability-assessment/
+  isDefinedByTaxonomy: csiro-rai-pattern-catalogue
+  patternType: process
+  appliesToLifecyclePhase: Requirements
+  hasStakeholder:
+  - Development teams
+  targetUsers: Business analysists, architects
+  objective: Trustworthiness
+  regulatoryMapping: ISO/IEC 42001:2023 Standard.

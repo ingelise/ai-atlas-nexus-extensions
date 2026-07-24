@@ -1,0 +1,10 @@
+entries:
+- id: csiro-rai-pattern-catalogue
+  name: CSIRO Responsible AI Pattern Catalogue
+  type: PatternTaxonomy
+  version: 1.0.0
+  url: https://research.csiro.au/ss/science/projects/responsible-ai-pattern-catalogue/
+  hasLicense: CC BY-NC-ND 4.0
+  description: A collection of ~50 Responsible AI governance, process, and product
+    patterns from CSIRO, mapped to EU AI Act and ISO/IEC 42001. Metadata only; full
+    descriptions available at source URL per CC BY-NC-ND 4.0 license.
